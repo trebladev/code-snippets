@@ -26,7 +26,7 @@ main() {
 
     echo '安装基础依赖……'
     "${elevate[@]}" apt-get update
-    "${elevate[@]}" env DEBIAN_FRONTEND=noninteractive apt-get install -y ca-certificates curl tmux
+    "${elevate[@]}" env DEBIAN_FRONTEND=noninteractive apt-get install -y ca-certificates curl tmux gh
 
     echo '配置 tmux……'
     local tmux_conf="${HOME}/.tmux.conf"
